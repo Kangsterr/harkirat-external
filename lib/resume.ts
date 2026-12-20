@@ -17,7 +17,6 @@ export const JOBS: Job[] = [
         title: "Quantitative Research - Vice President",
         dates: "Aug 2025 - Present",
         bullets: [
-          "Developed and validated Probability of Default (PD) models using **logistic regression** for wholesale credit risk, incorporating borrower financials and macroeconomic stress scenarios; backtested model calibration to support **CCAR** capital planning.",
           "Shipped a centralized data catalog webapp for **160+** datasets that increased user adoption of self-serve analytics by **3.5x** within 6 months.",
           "Designed an **LLM**-based workflow to generate and refine data definitions across **2,000+ attributes**, with governance controls to reduce feature discovery and selection time for model development.",
           "Built **AI tools** to automate data transformation and retrieval processes, reducing **20+ hours** of manual effort weekly.",

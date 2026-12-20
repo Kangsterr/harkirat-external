@@ -29,14 +29,15 @@ export default function Page() {
             <p className="label">Resume</p>
             <h1>Harkirat Kaur</h1>
             <p className="resume-contact">
-              <a href="tel:+14693802642">(469) 380-2642</a> · <a href="mailto:karhark96@gmail.com">karhark96@gmail.com</a> · <a href="https://www.linkedin.com/in/harkiratkaur/">LinkedIn</a> · Dallas, TX
+              <a href="tel:+14693802642">+1 469-380-2642</a> · <a href="mailto:karhark96@gmail.com">karhark96@gmail.com</a> · <a href="https://www.linkedin.com/in/harkiratkaur/">LinkedIn</a> · Dallas, TX
             </p>
           </div>
           <a className="repo-link" href="/files/harkirat-kaur-resume.pdf" download>Download PDF ↓</a>
         </div>
+        <h2 className="resume-h">Summary</h2>
         <p className="resume-summary">{SUMMARY}</p>
 
-        <h2 className="resume-h">Experience</h2>
+        <h2 className="resume-h">Employment History</h2>
         {JOBS.map((j) => (
           <section className="resume-job" key={j.company}>
             <div className="resume-co">
@@ -63,7 +64,7 @@ export default function Page() {
           ))}
         </section>
 
-        <h2 className="resume-h">Skills</h2>
+        <h2 className="resume-h">Skills and Interests</h2>
         <section className="resume-job">
           {SKILLS.map((s) => (
             <div className="resume-skills" key={s.label}>

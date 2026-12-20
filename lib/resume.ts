@@ -1,7 +1,7 @@
 // Web version of the resume at /resume. The PDF lives in public/files/harkirat-kaur-resume.pdf.
 // Keep both in sync when the resume changes. Phone number stays off the site.
 export const SUMMARY =
-  "Data Scientist with 6+ years of product analytics and machine learning experience, specializing in end-to-end pipeline, A/B experimentation, and impact analysis. Strong track record of partnering with product and engineering teams to launch data-driven features and streamline operations. Generated over $100M in total business value through revenue growth and cost optimization.";
+  "Data Scientist with 6+ years of product analytics and machine learning experience, specializing in end-to-end pipelines, A/B experimentation, and impact analysis. Strong track record of partnering with product and engineering teams to launch data-driven features and streamline operations. Delivered over $100M in total business value through revenue growth and cost optimization.";
 
 export type Role = { title: string; dates: string; bullets: string[] };
 export type Job = { company: string; place: string; color: string; roles: Role[] };
@@ -9,19 +9,19 @@ export type Job = { company: string; place: string; color: string; roles: Role[]
 // Text below is copied word for word from the resume PDF. Keep it that way.
 export const JOBS: Job[] = [
   {
-    company: "JP Morgan Chase",
+    company: "JPMorgan Chase",
     place: "Dallas, TX",
     color: "#7a4a2a",
     roles: [
       {
         title: "Quantitative Research - Vice President",
-        dates: "Aug 2025 - Current",
+        dates: "Aug 2025 - Present",
         bullets: [
           "Developed and validated Probability of Default (PD) models using logistic regression for wholesale credit risk, incorporating borrower financials and macroeconomic stress scenarios; backtested model calibration to support CCAR capital planning.",
           "Shipped a centralized data catalog webapp for 160+ datasets that increased user adoption of self-serve analytics by 3.5x within 6 months.",
           "Designed an LLM-based workflow to generate and refine data definitions across 2,000+ attributes, with governance controls to reduce feature discovery and selection time for model development.",
           "Built AI tools to automate data transformation and retrieval processes, reducing 20+ hours of manual effort weekly.",
-          "Built a code review nudge that sends LLM-summarized review notifications to Teams groups, speeding up review cycles.",
+          "Deployed a code review nudge that sends LLM-summarized review notifications to Teams groups, speeding up review cycles by 4 hours weekly.",
           "Established data quality, sourcing, and distribution standards across Quantitative Research, improving inputs to credit risk models covering $300B+ in loan exposure.",
         ],
       },
@@ -42,7 +42,6 @@ export const JOBS: Job[] = [
           "Shaped product planning and annual goal targets by building a forecasting model to predict customer-level AWS usage; identified customers above/below targets and supported roadmap development through actionable gap-to-goal insights.",
           "Led an A/B test to quantify Amazon Q’s impact on Lightsail adoption, informing the decision to launch the feature.",
           "Built a rule-based fraud scoring system from historical fraud patterns and user behavior, reaching 92% precision; scores fed downstream ML models and removed fraudulent activity from executive revenue reporting.",
-          "Identified under-billing in customer data transfer revenue, uncovering a $40M loss for AWS. Developed a monitoring tool in a Tableau dashboard to detect and highlight impacted customers.",
         ],
       },
       {
@@ -50,8 +49,8 @@ export const JOBS: Job[] = [
         dates: "Nov 2020 - Dec 2022",
         bullets: [
           "Built first-ever product instrumentation pipeline to capture feature usage events across DynamoDB systems using PySpark and AWS Glue; enabled real-time dashboarding and A/B test analysis. Template adopted org-wide by 4+ product teams.",
-          "Led the revamp of legacy ETL code, reducing processing time by 30 hours and improving overall efficiency by 43%.",
-          "Implemented Lambda python scripts for automated ETL and report alerts, reducing on-call monitoring time by 18%.",
+          "Led the revamp of legacy ETL code, reducing processing time by 30 hours weekly and improving overall efficiency by 43%.",
+          "Implemented Lambda Python scripts for automated ETL and report alerts, reducing on-call monitoring time by 18%.",
         ],
       },
     ],
@@ -64,6 +63,6 @@ export const EDUCATION = [
 ];
 
 export const SKILLS = [
-  { label: "Methodology", items: ["Data Modeling", "ETL/ELT", "A/B Testing", "Statistical Analysis", "Agentic AI Frameworks", "LLM's", "Classification", "Decision Trees", "Linear/Logistic Regression", "Anomaly Detection", "Time Series Forecasting", "Causal Inference"] },
+  { label: "Methodology", items: ["Data Modeling", "ETL/ELT", "A/B Testing", "Statistical Analysis", "Agentic AI Frameworks", "LLMs", "Classification", "Decision Trees", "Linear/Logistic Regression", "Anomaly Detection", "Time Series Forecasting", "Causal Inference"] },
   { label: "Tools & Languages", items: ["SQL", "Python", "R", "Git", "dbt", "SageMaker", "AWS", "Redshift", "Glue", "Athena", "S3", "Lake Formation", "Lambda", "PySpark", "Tableau", "Power BI", "QuickSight", "Plotly", "Excel"] },
 ];
